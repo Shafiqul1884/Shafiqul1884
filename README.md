@@ -1,9 +1,8 @@
-<h1 align="center">Hi 👋, I'm Md.Shafiqul Islam</h1>
-<h1 ### Hi, I'm Md. Shafiqul Islam 👋
+## Hi, I'm Md. Shafiqul Islam 👋
 
 I'm a Computer Science graduate and Machine Learning Researcher with a strong interest in developing intelligent computational models through machine learning and deep learning.
 
-My research focuses on:
+### 🔬 Research Interests
 
 - **Machine Learning & Deep Learning**
 - **Bioinformatics & Computational Biology**
@@ -12,9 +11,13 @@ My research focuses on:
 - **Transfer Learning & Transformer-based Models**
 - **Feature Engineering and Predictive Modelling**
 
-I primarily work with Python and deep learning frameworks, including PyTorch and TensorFlow. I enjoy implementing research ideas, experimenting with advanced ML architectures, analysing data, and reproducing scientific findings.
+### 💻 Technical Focus
 
-**Research Goal:** Exploring advanced machine learning methods to solve challenging computational and biological problems.</h1>
+I primarily work with **Python** and deep learning frameworks, including **PyTorch** and **TensorFlow**. I enjoy implementing research ideas, experimenting with advanced ML architectures, analysing data, and reproducing scientific findings.
+
+### 🎯 Research Goal
+
+Exploring advanced machine learning methods to solve challenging computational and biological problems.
 - 📫 How to reach me **mdshafiqulislam1884@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
