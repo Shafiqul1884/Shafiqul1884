@@ -15,6 +15,12 @@ I'm a Computer Science graduate and Machine Learning Researcher with a strong in
 
 I primarily work with **Python** and deep learning frameworks, including **PyTorch** and **TensorFlow**. I enjoy implementing research ideas, experimenting with advanced ML architectures, analysing data, and reproducing scientific findings.
 
+### 📚 Publications
+
+1. [A Machine Learning Based Approach to Classify Tense from English Text](https://doi.org/10.1109/COMPAS60761.2024.10796112)
+
+2. [A Low-Cost Portable IoT System for Environmental Monitoring: Assessing the Impact of Microclimates on UV Radiation](https://doi.org/10.1109/ICCIT68739.2025.11490167)
+   
 ### 🎯 Research Goal
 
 Exploring advanced machine learning methods to solve challenging computational and biological problems.
