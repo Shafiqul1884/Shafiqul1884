@@ -24,10 +24,12 @@ I primarily work with **Python** and deep learning frameworks, including **PyTor
 ### 🎯 Research Goal
 
 Exploring advanced machine learning methods to solve challenging computational and biological problems.
-- 📫 How to reach me **mdshafiqulislam1884@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/md-shafiqul-islam-razib/)
+- **Google Scholar:** [Google Scholar Profile](https://scholar.google.com/citations?user=bBNsBUcAAAAJ&hl=en)
+- **Email:** [mdshafiqulislam1884@gmail.com](mailto:mdshafiqulislam1884@gmail.com)
 <a href="https://codeforces.com/profile/md_shafiqul_islam4656" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="md_shafiqul_islam4656" height="30" width="40" /></a>
 </p>
 
