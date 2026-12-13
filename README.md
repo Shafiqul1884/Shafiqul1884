@@ -22,8 +22,6 @@ Exploring advanced machine learning methods to solve challenging computational a
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://fb.com/md shafiqul islam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="md shafiqul islam" height="30" width="40" /></a>
-<a href="https://instagram.com/md shafiqul islam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="md shafiqul islam" height="30" width="40" /></a>
 <a href="https://codeforces.com/profile/md_shafiqul_islam4656" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="md_shafiqul_islam4656" height="30" width="40" /></a>
 </p>
 
